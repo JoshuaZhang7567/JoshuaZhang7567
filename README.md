@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi! I'm Joshua Jing Zhang.</h1>
+<h2 align="center">Joshua Zhang</h2>
 
 <div align="center">
   <a href="#"><img src="https://img.shields.io/badge/University-U%20of%20T-00204E?style=flat" alt="UofT"></a>
