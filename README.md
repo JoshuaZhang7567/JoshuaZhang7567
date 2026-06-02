@@ -1,4 +1,4 @@
-<h2 align="center">Joshua Zhang</h2>
+<h1 align="center">Joshua Zhang</h1>
 
 <div align="center">
   <a href="#"><img src="https://img.shields.io/badge/University-U%20of%20T-00204E?style=flat" alt="UofT"></a>
