@@ -8,7 +8,7 @@
 
 <br>
 
-
+###About Me
 - **Focus:** Computer Engineer
 - **Current:** Contributing code for Blue Sky Solar Racing, Working on 5G Agentic Networks, Designing a CPU
 - **Education:** Computer Engineering Student at University of Toronto
@@ -28,9 +28,7 @@
 
 **Frameworks & Libraries:**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 
