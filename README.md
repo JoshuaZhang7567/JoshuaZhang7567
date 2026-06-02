@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">👋 Hi! I'm Joshua Jing Zhang.</h1>
 
-<!--
-**JoshuaZhang7567/JoshuaZhang7567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <a href="#"><img src="https://img.shields.io/badge/University-U%20of%20T-00204E?style=flat" alt="UofT"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Major-Computer%20Engineering-00204E?style=flat" alt="Computer Engineering"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Team-Blue%20Sky%20Solar%20Racing-blue?style=flat" alt="Solar Racing"></a>
+</div>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📄 about-me.json
+
+```json
+{
+  "focus": "AI/ML Application Developer & Computer Engineer",
+  "current": "🏎️ Contributing code and planning for Blue Sky Solar Racing",
+  "education": "🏛️ Computer Engineering Student at University of Toronto (Skule™)",
+  "hobby": "Local design projects & exploring the Apple ecosystem",
+  "currently_learning": ["Machine Learning", "Generative AI", "Gemini API"]
+}
