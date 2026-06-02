@@ -8,13 +8,13 @@
 
 <br>
 
-```
-focus: Computer Engineer
-current: Contributing code for Blue Sky Solar Racing, Working on 5G Agentic Networks, Designing a CPU
-education: Computer Engineering Student at University of Toronto
-hobby: Guitar and Hockey 
-learning: Machine Learning, 5G Networks, AI Agents, Computer Architecture
-```
+
+**Focus:** Computer Engineer
+**Current:** Contributing code for Blue Sky Solar Racing, Working on 5G Agentic Networks, Designing a CPU
+**Education:** Computer Engineering Student at University of Toronto
+**Hobby:** Guitar and Hockey 
+**Learning:** Machine Learning, 5G Networks, AI Agents, Computer Architecture
+
 
 ### 💻 Technologies & Tools
 
