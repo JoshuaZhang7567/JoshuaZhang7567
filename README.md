@@ -8,7 +8,7 @@
 
 <br>
 
-###About Me
+About Me
 - **Focus:** Computer Engineer
 - **Current:** Contributing code for Blue Sky Solar Racing, Working on 5G Agentic Networks, Designing a CPU
 - **Education:** Computer Engineering Student at University of Toronto
@@ -16,7 +16,7 @@
 - **Learning:** Machine Learning, 5G Networks, AI Agents, Computer Architecture
 
 
-### 💻 Technologies & Tools
+💻 Technologies & Tools
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
